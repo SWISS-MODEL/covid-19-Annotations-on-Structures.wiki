@@ -78,3 +78,22 @@ for rnum in rnums:
     annotation.add("P0DTD1", rnum+offset, 'r', 'Nucleotide binding site')
 print(annotation)
 ```
+
+You can directly copy the generated output into the annotation form on
+https://beta.swissmodel.expasy.org/repository/covid_annotation_upload
+```
+P0DTD1	4943	4943	#ff0000	Nucleotide binding site
+P0DTD1	4945	4945	#ff0000	Nucleotide binding site
+P0DTD1	4948	4948	#ff0000	Nucleotide binding site
+P0DTD1	4949	4949	#ff0000	Nucleotide binding site
+P0DTD1	5010	5010	#ff0000	Nucleotide binding site
+P0DTD1	5013	5013	#ff0000	Nucleotide binding site
+P0DTD1	5014	5014	#ff0000	Nucleotide binding site
+P0DTD1	5015	5015	#ff0000	Nucleotide binding site
+P0DTD1	5074	5074	#ff0000	Nucleotide binding site
+P0DTD1	5152	5152	#ff0000	Nucleotide binding site
+P0DTD1	5190	5190	#ff0000	Nucleotide binding site
+```
+
+alternatively, you can adapt the script to directly fire a post request
+see here: https://github.com/SWISS-MODEL/covid-19-Annotations-on-Structures/blob/master/utils/sm_annotations.py
